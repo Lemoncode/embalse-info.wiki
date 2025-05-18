@@ -95,7 +95,7 @@ TODO: Comprobar si la lista esta completa
 | Jerte-Plasencia         | Cáceres   | Extremadura        |
 | Valdeobispo             | Cáceres   | Extremadura        |
 
-# Murcia
+#### Murcia
 
 | Embalse               | Ubicación             | Comunidad Autónoma |
 |-----------------------|-----------------------|--------------------|
@@ -119,6 +119,57 @@ TODO: Comprobar si la lista esta completa
 | Pliego                | Pliego                | Región de Murcia   |
 | Rambla del Judío      | Murcia                | Región de Murcia   |
 | Rambla del Moro       | Murcia                | Región de Murcia   |
+
+#### Castilla la mancha
+
+| Embalse                    | Provincia      | Comunidad Autónoma     |
+|----------------------------|----------------|-------------------------|
+| Almansa                    | Albacete       | Castilla-La Mancha      |
+| Talave                     | Albacete       | Castilla-La Mancha      |
+| Fuensanta                  | Albacete       | Castilla-La Mancha      |
+| Camarillas                 | Albacete       | Castilla-La Mancha      |
+| El Cenajo                  | Albacete       | Castilla-La Mancha      |
+| Turillas                   | Albacete       | Castilla-La Mancha      |
+| Laguna de Pétrola          | Albacete       | Castilla-La Mancha      |
+| Laguna del Salobral        | Albacete       | Castilla-La Mancha      |
+| Laguna de Navalcudia       | Albacete       | Castilla-La Mancha      |
+| Lagunas de Ruidera         | Albacete       | Castilla-La Mancha      |
+| Peñarroya                 | Ciudad Real    | Castilla-La Mancha      |
+| La Cabezuela               | Ciudad Real    | Castilla-La Mancha      |
+| Gasset                     | Ciudad Real    | Castilla-La Mancha      |
+| El Vicario                 | Ciudad Real    | Castilla-La Mancha      |
+| Montoro                    | Ciudad Real    | Castilla-La Mancha      |
+| Torre de Abraham           | Ciudad Real    | Castilla-La Mancha      |
+| Los Muleros                | Ciudad Real    | Castilla-La Mancha      |
+| Guadalmena                 | Ciudad Real    | Castilla-La Mancha      |
+| Cíjara                    | Ciudad Real    | Castilla-La Mancha      |
+| Molino de la Chincha       | Cuenca         | Castilla-La Mancha      |
+| Buendía                   | Cuenca         | Castilla-La Mancha      |
+| La Toba                    | Cuenca         | Castilla-La Mancha      |
+| Alarcón                    | Cuenca         | Castilla-La Mancha      |
+| Contreras                  | Cuenca         | Castilla-La Mancha      |
+| Los Muleros                | Cuenca         | Castilla-La Mancha      |
+| Laguna del Hito            | Cuenca         | Castilla-La Mancha      |
+| Mar de Castilla            | Cuenca         | Castilla-La Mancha      |
+| Entrepeñas                 | Guadalajara    | Castilla-La Mancha      |
+| Buendía                   | Guadalajara    | Castilla-La Mancha      |
+| La Tajera                  | Guadalajara    | Castilla-La Mancha      |
+| Pálmaces                   | Guadalajara    | Castilla-La Mancha      |
+| Alcorlo                    | Guadalajara    | Castilla-La Mancha      |
+| El Vado                    | Guadalajara    | Castilla-La Mancha      |
+| Beleña                     | Guadalajara    | Castilla-La Mancha      |
+| La Portiña                 | Toledo         | Castilla-La Mancha      |
+| Rosarito                   | Toledo         | Castilla-La Mancha      |
+| Navalcán                   | Toledo         | Castilla-La Mancha      |
+| Azután                     | Toledo         | Castilla-La Mancha      |
+| Cazalegas                  | Toledo         | Castilla-La Mancha      |
+| Castrejón                  | Toledo         | Castilla-La Mancha      |
+| La Vega del Jabalón        | Toledo         | Castilla-La Mancha      |
+| El Torcón                  | Toledo         | Castilla-La Mancha      |
+| Peñarroya                 | Toledo         | Castilla-La Mancha      |
+| Valdecañas                 | Toledo         | Castilla-La Mancha      |
+| Laguna de Taray            | Toledo         | Castilla-La Mancha      |
+
 
 
 

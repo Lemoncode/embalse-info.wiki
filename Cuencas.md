@@ -170,6 +170,264 @@ TODO: Comprobar si la lista esta completa
 | Valdecañas                 | Toledo         | Castilla-La Mancha      |
 | Laguna de Taray            | Toledo         | Castilla-La Mancha      |
 
+#### Comunidad Valenciana
+
+| Embalse                 | Provincia   | Comunidad Autónoma     |
+|-------------------------|-------------|------------------------|
+| Amadorio                | Alicante    | Comunidad Valenciana   |
+| Beniarrés               | Alicante    | Comunidad Valenciana   |
+| La Pedrera              | Alicante    | Comunidad Valenciana   |
+| Guadalest               | Alicante    | Comunidad Valenciana   |
+| Crevillente             | Alicante    | Comunidad Valenciana   |
+| Tibi                    | Alicante    | Comunidad Valenciana   |
+| Ulldecona               | Castellón   | Comunidad Valenciana   |
+| María Cristina          | Castellón   | Comunidad Valenciana   |
+| Sichar                  | Castellón   | Comunidad Valenciana   |
+| Arenós                  | Castellón   | Comunidad Valenciana   |
+| Regajo                  | Castellón   | Comunidad Valenciana   |
+| Alcora                  | Castellón   | Comunidad Valenciana   |
+| Benagéber               | Valencia    | Comunidad Valenciana   |
+| Bellús                  | Valencia    | Comunidad Valenciana   |
+| Forata                  | Valencia    | Comunidad Valenciana   |
+| Buseo                   | Valencia    | Comunidad Valenciana   |
+| Contreras               | Valencia    | Comunidad Valenciana   |
+| Cortes II               | Valencia    | Comunidad Valenciana   |
+| El Naranjero            | Valencia    | Comunidad Valenciana   |
+| Escalona                | Valencia    | Comunidad Valenciana   |
+| Loriguilla              | Valencia    | Comunidad Valenciana   |
+| Tous - La Ribera        | Valencia    | Comunidad Valenciana   |
+| Embarcaderos            | Valencia    | Comunidad Valenciana   |
+
+## Castilla y León
+
+| Embalse                 | Provincia   | Comunidad Autónoma |
+|-------------------------|-------------|--------------------|
+| Barrios de Luna         | León        | Castilla y León    |
+| Riaño                   | León        | Castilla y León    |
+| Porma                   | León        | Castilla y León    |
+| Villameca               | León        | Castilla y León    |
+| Bárcena                 | León        | Castilla y León    |
+| Camporredondo           | Palencia    | Castilla y León    |
+| Compuerto               | Palencia    | Castilla y León    |
+| Cervera-Ruesga          | Palencia    | Castilla y León    |
+| La Requejada            | Palencia    | Castilla y León    |
+| Aguilar de Campoo       | Palencia    | Castilla y León    |
+| Santa Teresa            | Salamanca   | Castilla y León    |
+| Irueña                  | Salamanca   | Castilla y León    |
+| Águeda                  | Salamanca   | Castilla y León    |
+| Castro de las Cogotas   | Ávila       | Castilla y León    |
+| Linares del Arroyo      | Segovia     | Castilla y León    |
+| El Pontón Alto          | Segovia     | Castilla y León    |
+| Cuerda del Pozo         | Soria       | Castilla y León    |
+| Arlanzón                | Burgos      | Castilla y León    |
+| Úzquiza                 | Burgos      | Castilla y León    |
+| San José                | Valladolid  | Castilla y León    |
+| Ricobayo                | Zamora      | Castilla y León    |
+| Villalcampo             | Zamora      | Castilla y León    |
+| Almendra                | Salamanca   | Castilla y León    |
+| Saucelle                | Salamanca   | Castilla y León    |
+| Aldeadávila             | Salamanca   | Castilla y León    |
+| Castro                  | Zamora      | Castilla y León    |
+
+#### Madrid
+
+| Embalse                 | Provincia | Comunidad Autónoma     |
+|-------------------------|-----------|------------------------|
+| El Atazar               | Madrid    | Comunidad de Madrid    |
+| Santillana              | Madrid    | Comunidad de Madrid    |
+| Valmayor                | Madrid    | Comunidad de Madrid    |
+| El Vado                 | Madrid    | Comunidad de Madrid    |
+| Pinilla                 | Madrid    | Comunidad de Madrid    |
+| Navacerrada             | Madrid    | Comunidad de Madrid    |
+| La Jarosa               | Madrid    | Comunidad de Madrid    |
+| Pedrezuela              | Madrid    | Comunidad de Madrid    |
+| Navalegas               | Madrid    | Comunidad de Madrid    |
+| Puentes Viejas          | Madrid    | Comunidad de Madrid    |
+| Riosequillo             | Madrid    | Comunidad de Madrid    |
+| El Villar               | Madrid    | Comunidad de Madrid    |
+| Manzanares el Real      | Madrid    | Comunidad de Madrid    |
+| Navalmedio              | Madrid    | Comunidad de Madrid    |
+
+
+#### Aragón
+
+| Embalse                 | Provincia   | Comunidad Autónoma |
+|-------------------------|-------------|--------------------|
+| Mequinenza              | Zaragoza    | Aragón             |
+| Mediano                 | Huesca      | Aragón             |
+| El Grado                | Huesca      | Aragón             |
+| La Tranquera            | Zaragoza    | Aragón             |
+| La Sotonera             | Huesca      | Aragón             |
+| Canelles                | Huesca      | Aragón             |
+| Barasona                | Huesca      | Aragón             |
+| Vadiello                | Huesca      | Aragón             |
+| La Peña                 | Huesca      | Aragón             |
+| Llauset                 | Huesca      | Aragón             |
+| Escales                 | Huesca      | Aragón             |
+| Calanda                 | Teruel      | Aragón             |
+| Santolea                | Teruel      | Aragón             |
+| Cueva Foradada          | Teruel      | Aragón             |
+| Lechago                 | Teruel      | Aragón             |
+| Maidevera               | Zaragoza    | Aragón             |
+| Moneva                  | Zaragoza    | Aragón             |
+| La Loteta               | Zaragoza    | Aragón             |
+| Mezalocha               | Zaragoza    | Aragón             |
+| Ardisa                  | Zaragoza    | Aragón             |
+| El Val                  | Zaragoza    | Aragón             |
+| Aliaga                  | Teruel      | Aragón             |
+| Almochuel               | Zaragoza    | Aragón             |
+| Arguis                  | Huesca      | Aragón             |
+| Montearagón             | Huesca      | Aragón             |
+| San Salvador            | Huesca      | Aragón             |
+| Santa Ana               | Huesca      | Aragón             |
+| Lanuza                  | Huesca      | Aragón             |
+| Baserca                 | Huesca      | Aragón             |
+| Las Torcas              | Zaragoza    | Aragón             |
+| Las Parras              | Teruel      | Aragón             |
+| Las Fitas               | Zaragoza    | Aragón             |
+| El Vado                 | Zaragoza    | Aragón             |
+
+
+#### Cataluña
+
+| Embalse                 | Provincia     | Comunidad Autónoma |
+|-------------------------|---------------|--------------------|
+| Sau                     | Barcelona     | Cataluña           |
+| La Baells               | Barcelona     | Cataluña           |
+| La Llosa del Cavall     | Lleida        | Cataluña           |
+| Sant Ponç               | Lleida        | Cataluña           |
+| Talarn (Sant Antoni)    | Lleida        | Cataluña           |
+| Camarasa                | Lleida        | Cataluña           |
+| Rialb                   | Lleida        | Cataluña           |
+| Oliana                  | Lleida        | Cataluña           |
+| Santa Anna              | Lleida        | Cataluña           |
+| Escales                 | Lleida        | Cataluña           |
+| Cavallers               | Lleida        | Cataluña           |
+| Susqueda                | Girona        | Cataluña           |
+| Boadella                | Girona        | Cataluña           |
+| Darnius                 | Girona        | Cataluña           |
+
+
+#### La Rioja
+
+| Embalse                 | Provincia | Comunidad Autónoma |
+|-------------------------|-----------|--------------------|
+| González Lacasa (Ortigosa de Cameros) | La Rioja  | La Rioja           |
+| Pajares                 | La Rioja  | La Rioja           |
+| Mansilla                | La Rioja  | La Rioja           |
+| Enciso                  | La Rioja  | La Rioja           |
+| Terroba                 | La Rioja  | La Rioja           |
+
+
+#### Galicia
+
+| Embalse                 | Provincia       | Comunidad Autónoma |
+|-------------------------|------------------|--------------------|
+| Belesar                 | Lugo             | Galicia            |
+| Peares                  | Lugo/Ourense     | Galicia            |
+| Portodemouros           | A Coruña         | Galicia            |
+| Castrelo de Miño        | Ourense          | Galicia            |
+| As Conchas              | Ourense          | Galicia            |
+| Salas                   | Lugo             | Galicia            |
+| Vilasouto               | Lugo             | Galicia            |
+| Prada                   | Ourense          | Galicia            |
+| Santo Estevo            | Ourense          | Galicia            |
+| San Martiño             | Ourense          | Galicia            |
+| Bao                     | Lugo             | Galicia            |
+| A Baxe                  | Pontevedra       | Galicia            |
+| Eiras                   | Pontevedra       | Galicia            |
+| Zamáns                  | Pontevedra       | Galicia            |
+| Cecebre                 | A Coruña         | Galicia            |
+| Fervenza                | A Coruña         | Galicia            |
+| Santa Uxía              | A Coruña         | Galicia            |
+
+#### Asturias
+
+| Embalse                 | Provincia | Comunidad Autónoma |
+|-------------------------|-----------|--------------------|
+| Tanes                   | Asturias  | Asturias           |
+| Rioseco                 | Asturias  | Asturias           |
+| San Andrés de los Tacones | Asturias | Asturias         |
+| Arbón                   | Asturias  | Asturias           |
+| La Barca                | Asturias  | Asturias           |
+| Salime                  | Asturias  | Asturias           |
+| Doiras                  | Asturias  | Asturias           |
+
+
+#### Cantabria
+
+| Embalse                 | Provincia  | Comunidad Autónoma |
+|-------------------------|------------|--------------------|
+| Ebro (Reinosa)          | Cantabria  | Cantabria          |
+| Alsa                    | Cantabria  | Cantabria          |
+| Mediajo Frío            | Cantabria  | Cantabria          |
+| La Cohilla              | Cantabria  | Cantabria          |
+
+
+#### Pais vasco
+
+| Embalse                 | Provincia     | Comunidad Autónoma |
+|-------------------------|---------------|--------------------|
+| Ullibarri-Gamboa        | Álava         | País Vasco         |
+| Urrunaga                | Álava         | País Vasco         |
+| Albina                  | Álava         | País Vasco         |
+| San Pedro              | Álava         | País Vasco         |
+| Artiba                 | Vizcaya       | País Vasco         |
+| Oiola                  | Vizcaya       | País Vasco         |
+| Nocedal                | Vizcaya       | País Vasco         |
+| Aixola                 | Gipuzkoa      | País Vasco         |
+| Urkulu                 | Gipuzkoa      | País Vasco         |
+| Barrendiola            | Gipuzkoa      | País Vasco         |
+| Ibai-Eder              | Gipuzkoa      | País Vasco         |
+
+
+#### Navarra
+
+| Embalse                 | Provincia | Comunidad Autónoma |
+|-------------------------|-----------|--------------------|
+| Yesa                    | Navarra   | Navarra            |
+| Itoiz                   | Navarra   | Navarra            |
+| Eugui                   | Navarra   | Navarra            |
+| Alloz                   | Navarra   | Navarra            |
+| Mendillorri             | Navarra   | Navarra            |
+| Irabia                  | Navarra   | Navarra            |
+
+
+#### Islas Canarias
+
+| Embalse                         | Isla          | Comunidad Autónoma     |
+|----------------------------------|---------------|------------------------|
+| Soria                           | Gran Canaria  | Islas Canarias         |
+| Chira                           | Gran Canaria  | Islas Canarias         |
+| Cueva de las Niñas              | Gran Canaria  | Islas Canarias         |
+| Ayagaures                       | Gran Canaria  | Islas Canarias         |
+| Fataga                          | Gran Canaria  | Islas Canarias         |
+| El Mulato                       | Gran Canaria  | Islas Canarias         |
+| El Palmar                       | Tenerife      | Islas Canarias         |
+| Valle Molina                    | Tenerife      | Islas Canarias         |
+| San Antonio                     | Tenerife      | Islas Canarias         |
+| Montaña de Taco                 | Tenerife      | Islas Canarias         |
+| Dos Pinos                       | La Palma      | Islas Canarias         |
+| La Laguna de Barlovento         | La Palma      | Islas Canarias         |
+| Las Lomadas                     | La Palma      | Islas Canarias         |
+| El Paso                         | La Palma      | Islas Canarias         |
+
+
+#### Baleares
+
+| Embalse              | Isla     | Comunidad Autónoma |
+|----------------------|----------|--------------------|
+| Cúber                | Mallorca | Islas Baleares     |
+| Gorg Blau            | Mallorca | Islas Baleares     |
+
+
+#### Ceuta y Melilla
+
+| Embalse                   | Ciudad Autónoma | Comunidad Autónoma |
+|---------------------------|------------------|--------------------|
+| Embalse del Infierno      | Ceuta            | Ceuta              |
+| Embalse de Renegado       | Ceuta            | Ceuta              |
+| Embalse de las Adelfas    | Melilla          | Melilla            |
 
 
 

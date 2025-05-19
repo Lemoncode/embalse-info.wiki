@@ -36,15 +36,15 @@ Y el mapeo de embalses por comunidad autónoma y provincia
 
 TODO: Comprobar si la lista esta completa
 
-| ID Embalse    | Embalse                   | Provincia   | Comunidad Autónoma | Cuenca Hidrográfica | Capacidad |
-|---------------|---------------------------|-------------|--------------------|---------------------|-----------|
-|               | Benínar                   | Almería     | Andalucía          |                     |           |
-|               | Cuevas de Almanzora       | Almería     | Andalucía          |                     |           |
-|               | Isabel II                 | Almería     | Andalucía          |                     |           |
-|               | Guadalcacín               | Cádiz       | Andalucía          |                     |           |
-|               | Zahara-El Gastor          | Cádiz       | Andalucía          |                     |           |
-|               | Los Hurones               | Cádiz       | Andalucía          |                     |           |
-|               | Bornos                    | Cádiz       | Andalucía          |                     |           |
+| ID Embalse    | Embalse                   | Provincia   | Comunidad Autónoma | Cuenca Hidrográfica   | Capacidad |
+|---------------|---------------------------|-------------|--------------------|-----------------------|-----------|
+|               | Benínar                   | Almería     | Andalucía          | Mediterránea Andaluza | 63        |
+|               | Cuevas de Almanzora       | Almería     | Andalucía          | Mediterránea Andaluza | 161       |
+|               | Isabel II                 | Almería     | Andalucía          |                       |           |
+|               | Guadalcacín               | Cádiz       | Andalucía          | Guadalete-Barbate     | 800       |
+|               | Zahara-El Gastor          | Cádiz       | Andalucía          | Guadalete-Barbate     | 223       |
+|               | Los Hurones               | Cádiz       | Andalucía          | Guadalete-Barbate     | 135       |
+| 58            | Bornos                    | Cádiz       | Andalucía          | Guadalete-Barbate     | 200       |
 |               | Iznájar                   | Córdoba     | Andalucía          |                     |           |
 |               | La Breña II               | Córdoba     | Andalucía          |                     |           |
 |               | Puente Nuevo              | Córdoba     | Andalucía          |                     |           |

@@ -36,39 +36,39 @@ Y el mapeo de embalses por comunidad autónoma y provincia
 
 TODO: Comprobar si la lista esta completa
 
-| Embalse                   | Provincia   | Comunidad Autónoma |
-|---------------------------|-------------|--------------------|
-| Benínar                   | Almería     | Andalucía          |
-| Cuevas de Almanzora       | Almería     | Andalucía          |
-| Isabel II                 | Almería     | Andalucía          |
-| Guadalcacín               | Cádiz       | Andalucía          |
-| Zahara-El Gastor          | Cádiz       | Andalucía          |
-| Los Hurones               | Cádiz       | Andalucía          |
-| Bornos                    | Cádiz       | Andalucía          |
-| Iznájar                   | Córdoba     | Andalucía          |
-| La Breña II               | Córdoba     | Andalucía          |
-| Puente Nuevo              | Córdoba     | Andalucía          |
-| San Rafael de Navallana   | Córdoba     | Andalucía          |
-| Negratín                  | Granada     | Andalucía          |
-| Cubillas                  | Granada     | Andalucía          |
-| Quéntar                   | Granada     | Andalucía          |
-| Rules                     | Granada     | Andalucía          |
-| Chanza                    | Huelva      | Andalucía          |
-| Piedras                   | Huelva      | Andalucía          |
-| Corumbel Bajo             | Huelva      | Andalucía          |
-| Andévalo                  | Huelva      | Andalucía          |
-| El Tranco                 | Jaén        | Andalucía          |
-| Giribaile                 | Jaén        | Andalucía          |
-| Guadalmena                | Jaén        | Andalucía          |
-| Quiebrajano               | Jaén        | Andalucía          |
-| La Viñuela                | Málaga      | Andalucía          |
-| Guadalhorce               | Málaga      | Andalucía          |
-| Conde de Guadalhorce      | Málaga      | Andalucía          |
-| Casasola                  | Málaga      | Andalucía          |
-| El Pintado                | Sevilla     | Andalucía          |
-| Retortillo                | Sevilla     | Andalucía          |
-| Torre del Águila          | Sevilla     | Andalucía          |
-| Melonares                 | Sevilla     | Andalucía          |
+| ID Embalse    | Embalse                   | Provincia   | Comunidad Autónoma | Cuenca Hidrográfica | Capacidad |
+|---------------|---------------------------|-------------|--------------------|---------------------|-----------|
+|               | Benínar                   | Almería     | Andalucía          |                     |           |
+|               | Cuevas de Almanzora       | Almería     | Andalucía          |                     |           |
+|               | Isabel II                 | Almería     | Andalucía          |                     |           |
+|               | Guadalcacín               | Cádiz       | Andalucía          |                     |           |
+|               | Zahara-El Gastor          | Cádiz       | Andalucía          |                     |           |
+|               | Los Hurones               | Cádiz       | Andalucía          |                     |           |
+|               | Bornos                    | Cádiz       | Andalucía          |                     |           |
+|               | Iznájar                   | Córdoba     | Andalucía          |                     |           |
+|               | La Breña II               | Córdoba     | Andalucía          |                     |           |
+|               | Puente Nuevo              | Córdoba     | Andalucía          |                     |           |
+|               | San Rafael de Navallana   | Córdoba     | Andalucía          |                     |           |
+|               | Negratín                  | Granada     | Andalucía          |                     |           |
+|               | Cubillas                  | Granada     | Andalucía          |                     |           |
+|               | Quéntar                   | Granada     | Andalucía          |                     |           |
+|               | Rules                     | Granada     | Andalucía          |                     |           |
+|               | Chanza                    | Huelva      | Andalucía          |                     |           |
+|               | Piedras                   | Huelva      | Andalucía          |                     |           |
+|               | Corumbel Bajo             | Huelva      | Andalucía          |                     |           |
+|               | Andévalo                  | Huelva      | Andalucía          |                     |           |
+|               | El Tranco                 | Jaén        | Andalucía          |                     |           |
+|               | Giribaile                 | Jaén        | Andalucía          |                     |           |
+|               | Guadalmena                | Jaén        | Andalucía          |                     |           |
+|               | Quiebrajano               | Jaén        | Andalucía          |                     |           |
+|               | La Viñuela                | Málaga      | Andalucía          |                     |           |
+|               | Guadalhorce               | Málaga      | Andalucía          |                     |           |
+|               | Conde de Guadalhorce      | Málaga      | Andalucía          |                     |           |
+|               | Casasola                  | Málaga      | Andalucía          |                     |           |
+|               | El Pintado                | Sevilla     | Andalucía          |                     |           |
+|               | Retortillo                | Sevilla     | Andalucía          |                     |           |
+|               | Torre del Águila          | Sevilla     | Andalucía          |                     |           |
+|               | Melonares                 | Sevilla     | Andalucía          |                     |           |
 
 #### Extremadura
 

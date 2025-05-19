@@ -36,39 +36,39 @@ Y el mapeo de embalses por comunidad autónoma y provincia
 
 TODO: Comprobar si la lista esta completa
 
-| ID Embalse    | Embalse                   | Provincia   | Comunidad Autónoma | Cuenca Hidrográfica   | Capacidad |
-|---------------|---------------------------|-------------|--------------------|-----------------------|-----------|
-| 51            | Benínar                   | Almería     | Andalucía          | Mediterránea Andaluza | 63        |
-| 118           | Cuevas de Almanzora       | Almería     | Andalucía          | Mediterránea Andaluza | 161       |
-|               | Isabel II - Nijar         | Almería     | Andalucía          |                       |           |
-| 152           | Guadalcacín               | Cádiz       | Andalucía          | Guadalete-Barbate     | 800       |
-| 350           | Zahara-El Gastor          | Cádiz       | Andalucía          | Guadalete-Barbate     | 223       |
-| 21            | Los Hurones               | Cádiz       | Andalucía          | Guadalete-Barbate     | 135       |
-| 58            | Bornos                    | Cádiz       | Andalucía          | Guadalete-Barbate     | 200       |
-| 171           | Iznájar                   | Córdoba     | Andalucía          | Guadalquivir          | 920       |
-| 376           | La Breña II               | Córdoba     | Andalucía          | Guadalquivir          | 823       |
-|               | Puente Nuevo              | Córdoba     | Andalucía          |                     |           |
-|               | San Rafael de Navallana   | Córdoba     | Andalucía          |                     |           |
-|               | Negratín                  | Granada     | Andalucía          |                     |           |
-|               | Cubillas                  | Granada     | Andalucía          |                     |           |
-|               | Quéntar                   | Granada     | Andalucía          |                     |           |
-|               | Rules                     | Granada     | Andalucía          |                     |           |
-|               | Chanza                    | Huelva      | Andalucía          |                     |           |
-|               | Piedras                   | Huelva      | Andalucía          |                     |           |
-|               | Corumbel Bajo             | Huelva      | Andalucía          |                     |           |
-|               | Andévalo                  | Huelva      | Andalucía          |                     |           |
-|               | El Tranco                 | Jaén        | Andalucía          |                     |           |
-|               | Giribaile                 | Jaén        | Andalucía          |                     |           |
-|               | Guadalmena                | Jaén        | Andalucía          |                     |           |
-|               | Quiebrajano               | Jaén        | Andalucía          |                     |           |
-|               | La Viñuela                | Málaga      | Andalucía          |                     |           |
-|               | Guadalhorce               | Málaga      | Andalucía          |                     |           |
-|               | Conde de Guadalhorce      | Málaga      | Andalucía          |                     |           |
-|               | Casasola                  | Málaga      | Andalucía          |                     |           |
-|               | El Pintado                | Sevilla     | Andalucía          |                     |           |
-|               | Retortillo                | Sevilla     | Andalucía          |                     |           |
-|               | Torre del Águila          | Sevilla     | Andalucía          |                     |           |
-|               | Melonares                 | Sevilla     | Andalucía          |                     |           |
+| ID Embalse    | Embalse                   | Provincia   | Comunidad Autónoma | Cuenca Hidrográfica    | Capacidad |
+|---------------|---------------------------|-------------|--------------------|------------------------|-----------|
+| 51            | Benínar                   | Almería     | Andalucía          | Mediterránea Andaluza  | 63        |
+| 118           | Cuevas de Almanzora       | Almería     | Andalucía          | Mediterránea Andaluza  | 161       |
+|               | Isabel II - Nijar         | Almería     | Andalucía          |                        |           |
+| 152           | Guadalcacín               | Cádiz       | Andalucía          | Guadalete-Barbate      | 800       |
+| 350           | Zahara-El Gastor          | Cádiz       | Andalucía          | Guadalete-Barbate      | 223       |
+| 21            | Los Hurones               | Cádiz       | Andalucía          | Guadalete-Barbate      | 135       |
+| 58            | Bornos                    | Cádiz       | Andalucía          | Guadalete-Barbate      | 200       |
+| 171           | Iznájar                   | Córdoba     | Andalucía          | Guadalquivir           | 920       |
+| 376           | La Breña II               | Córdoba     | Andalucía          | Guadalquivir           | 823       |
+| 242           | Puente Nuevo              | Córdoba     | Andalucía          | Guadalquivir           | 281       |
+| 267           | San Rafael de Navallana   | Córdoba     | Andalucía          | Guadalquivir           | 156       |
+| 211           | Negratín                  | Granada     | Andalucía          | Guadalquivir           | 571       |
+| 115           | Cubillas                  | Granada     | Andalucía          | Guadalquivir           | 14        |
+| 247           | Quéntar                   | Granada     | Andalucía          | Guadalquivir           | 14        |
+| 379           | Rules                     | Granada     | Andalucía          | Mediterránea Andaluza  | 111       |
+| 100           | Chanza                    | Huelva      | Andalucía          | Guadiana               | 338       |
+| 229           | Piedras                   | Huelva      | Andalucía          | Tinto, Odiel y Piedras | 60        |
+| 113           | Corumbel Bajo             | Huelva      | Andalucía          | Tinto, Odiel y Piedras | 19        |
+| 355           | Andévalo                  | Huelva      | Andalucía          | Guadiana               | 634       |
+| 316           | Tranco de Beas            | Jaén        | Andalucía          | Guadalquivir           | 506       |
+| 148           | Giribaile                 | Jaén        | Andalucía          | Guadalquivir           | 491       |
+| 156           | Guadalmena                | Jaén        | Andalucía          | Guadalquivir           | 345       |
+| 248           | Quiebrajano               | Jaén        | Andalucía          | Guadalquivir           | 33        |
+| 347           | La Viñuela                | Málaga      | Andalucía          | Mediterránea Andaluza  | 168       |
+| 154           | Guadalhorce-Guadalteba    | Málaga      | Andalucía          | Mediterránea Andaluza  | 279       |
+| 108           | Conde de Guadalhorce      | Málaga      | Andalucía          | Mediterránea Andaluza  | 66        |
+| 380           | Casasola                  | Málaga      | Andalucía          | Mediterránea Andaluza  | 22        |
+| 231           | El Pintado                | Sevilla     | Andalucía          | Guadalquivir           | 215       |
+| 253           | Retortillo                | Sevilla     | Andalucía          | Guadalquivir           | 61        |
+| 312           | Torre del Águila          | Sevilla     | Andalucía          | Guadalquivir           | 48        |
+| 382           | Melonares                 | Sevilla     | Andalucía          | Guadalquivir           | 186       |
 
 #### Extremadura
 

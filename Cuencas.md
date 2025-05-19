@@ -41,6 +41,7 @@ TODO: Comprobar si la lista esta completa
 | 51            | Benínar                   | Almería     | Andalucía          | Mediterránea Andaluza  | 63        |
 | 118           | Cuevas de Almanzora       | Almería     | Andalucía          | Mediterránea Andaluza  | 161       |
 |               | Isabel II - Nijar         | Almería     | Andalucía          |                        |           |
+| 21            | Almodóvar                 | Cádiz       | Andalucía          | Guadalete-Barbate      | 6         |
 | 152           | Guadalcacín               | Cádiz       | Andalucía          | Guadalete-Barbate      | 800       |
 | 350           | Zahara-El Gastor          | Cádiz       | Andalucía          | Guadalete-Barbate      | 223       |
 | 21            | Los Hurones               | Cádiz       | Andalucía          | Guadalete-Barbate      | 135       |
@@ -57,6 +58,7 @@ TODO: Comprobar si la lista esta completa
 | 229           | Piedras                   | Huelva      | Andalucía          | Tinto, Odiel y Piedras | 60        |
 | 113           | Corumbel Bajo             | Huelva      | Andalucía          | Tinto, Odiel y Piedras | 19        |
 | 355           | Andévalo                  | Huelva      | Andalucía          | Guadiana               | 634       |
+| 4             | Aguascebas                | Jaén        | Andalucía          | Guadalquivir           | 6         |
 | 316           | Tranco de Beas            | Jaén        | Andalucía          | Guadalquivir           | 506       |
 | 148           | Giribaile                 | Jaén        | Andalucía          | Guadalquivir           | 491       |
 | 156           | Guadalmena                | Jaén        | Andalucía          | Guadalquivir           | 345       |

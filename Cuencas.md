@@ -38,15 +38,15 @@ TODO: Comprobar si la lista esta completa
 
 | ID Embalse    | Embalse                   | Provincia   | Comunidad Autónoma | Cuenca Hidrográfica   | Capacidad |
 |---------------|---------------------------|-------------|--------------------|-----------------------|-----------|
-|               | Benínar                   | Almería     | Andalucía          | Mediterránea Andaluza | 63        |
-|               | Cuevas de Almanzora       | Almería     | Andalucía          | Mediterránea Andaluza | 161       |
-|               | Isabel II                 | Almería     | Andalucía          |                       |           |
-|               | Guadalcacín               | Cádiz       | Andalucía          | Guadalete-Barbate     | 800       |
-|               | Zahara-El Gastor          | Cádiz       | Andalucía          | Guadalete-Barbate     | 223       |
-|               | Los Hurones               | Cádiz       | Andalucía          | Guadalete-Barbate     | 135       |
+| 51            | Benínar                   | Almería     | Andalucía          | Mediterránea Andaluza | 63        |
+| 118           | Cuevas de Almanzora       | Almería     | Andalucía          | Mediterránea Andaluza | 161       |
+|               | Isabel II - Nijar         | Almería     | Andalucía          |                       |           |
+| 152           | Guadalcacín               | Cádiz       | Andalucía          | Guadalete-Barbate     | 800       |
+| 350           | Zahara-El Gastor          | Cádiz       | Andalucía          | Guadalete-Barbate     | 223       |
+| 21            | Los Hurones               | Cádiz       | Andalucía          | Guadalete-Barbate     | 135       |
 | 58            | Bornos                    | Cádiz       | Andalucía          | Guadalete-Barbate     | 200       |
-|               | Iznájar                   | Córdoba     | Andalucía          |                     |           |
-|               | La Breña II               | Córdoba     | Andalucía          |                     |           |
+| 171           | Iznájar                   | Córdoba     | Andalucía          | Guadalquivir          | 920       |
+| 376           | La Breña II               | Córdoba     | Andalucía          | Guadalquivir          | 823       |
 |               | Puente Nuevo              | Córdoba     | Andalucía          |                     |           |
 |               | San Rafael de Navallana   | Córdoba     | Andalucía          |                     |           |
 |               | Negratín                  | Granada     | Andalucía          |                     |           |

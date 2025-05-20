@@ -1,5 +1,11 @@
 # Embalse Wiki
 
+## Plan actual
+
+Lo que hemos acordado esta semana
+
+[Plan](./Plan)
+
 ## Información sobre cuencas
 
 [Ir a información sobre cuencas](./Cuencas)

@@ -34,7 +34,7 @@ Cuencas internas de Cataluña, Galicia, País Vasco, Andalucía | Varios | Gesti
 
 De cara a scraping por cada cuenca
 
-## Cantabrico
+## 🟡 Cantabrico
 
 Su sitio oficial 
 
@@ -50,7 +50,7 @@ Este hay que hacerlo con playwright o puppeteer y aque si entramos en la info y 
 
 Lo unico positivo esa tabla está en HTML
 
-## Miño Sil
+## 🟢 Miño Sil
 
 Su sitio oficial 
 
@@ -62,7 +62,7 @@ https://saih.chminosil.es/index.php?url=/datos/mapas/mapa:H1/area:HID/acc:1
 
 Este se puede hacer con cheerio, hay que buscar las entradas que pongan "embalse"
 
-## Duero
+## 🟢 Duero
 
 La info de embalses
 
@@ -81,7 +81,7 @@ Su sitio oficial
 
 http://www.saihguadiana.com/
 
-## Guadalquivir
+## 🟢 Guadalquivir
 
 Su sitio oficial 
 
@@ -99,7 +99,7 @@ Su sitio oficial
 
 https://www.chsegura.es/es/cuenca/redes-de-control/saih/
 
-## Jucar
+## 🟡 Jucar
 
 Su sitio oficial 
 
@@ -114,7 +114,7 @@ ojo hay que elegir embalses, despues resumen y ya sale una tabla
 
 Hay que hacerlo con playwright
 
-## Ebro
+## 🟢 Ebro
 
 Su sitio oficial 
 

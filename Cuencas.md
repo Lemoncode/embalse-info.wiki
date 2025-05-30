@@ -50,6 +50,74 @@ Este hay que hacerlo con playwright o puppeteer y aque si entramos en la info y 
 
 Lo unico positivo esa tabla está en HTML
 
+## Miño Sil
+
+Su sitio oficial 
+
+https://saih.chminosil.es/index.php?url=/datos/mapas/mapa:H1/area:HID/acc:
+
+La info de embalses
+
+https://saih.chminosil.es/index.php?url=/datos/mapas/mapa:H1/area:HID/acc:1
+
+Este se puede hacer con cheerio, hay que buscar las entradas que pongan "embalse"
+
+## Duero
+
+## Tajo
+
+Su sitio oficial
+
+https://saihtajo.chtajo.es/
+
+## Guadiana
+
+Su sitio oficial
+
+http://www.saihguadiana.com/
+
+## Guadalquivir
+
+Su sitio oficial 
+
+https://www.chguadalquivir.es/saih/
+
+La info de embalses
+
+
+## Segura
+
+Su sitio oficial 
+
+https://www.chsegura.es/es/cuenca/redes-de-control/saih/
+
+## Jucar
+
+Su sitio oficial 
+
+https://saih.chj.es/chj/saih/
+
+## Ebro
+
+Su sitio oficial 
+
+https://www.saihebro.com/homepage/estado-cuenca-ebro
+
+## Vasca
+
+Su sitio oficial
+
+https://www.uragentzia.euskadi.eus/inicio/
+
+## Catalana
+
+Su sitio oficial 
+
+https://aplicacions.aca.gencat.cat/aetr/vishid/
+
+## Andalucía
+
+http://www.redhidrosurmedioambiente.es/saih/
 
 # Comunidad autonoma
 

@@ -64,6 +64,11 @@ Este se puede hacer con cheerio, hay que buscar las entradas que pongan "embalse
 
 ## Duero
 
+La info de embalses
+
+
+https://www.saihduero.es/situacion-embalses
+
 ## Tajo
 
 Su sitio oficial
@@ -84,6 +89,9 @@ https://www.chguadalquivir.es/saih/
 
 La info de embalses
 
+https://www.chguadalquivir.es/saih/
+
+Segur si, pero madre mía (tabla chusquera a la izquierda)
 
 ## Segura
 
@@ -97,11 +105,26 @@ Su sitio oficial
 
 https://saih.chj.es/chj/saih/
 
+
+La info de embalses
+
+https://saih.chj.es/chj/saih/resumenEmbalses
+
+ojo hay que elegir embalses, despues resumen y ya sale una tabla
+
+Hay que hacerlo con playwright
+
 ## Ebro
 
 Su sitio oficial 
 
 https://www.saihebro.com/homepage/estado-cuenca-ebro
+
+La info embalses
+
+https://www.saihebro.com/tiempo-real/mapa-embalses-HG-toda-la-cuenca
+
+Si (tabla abajo)
 
 ## Vasca
 

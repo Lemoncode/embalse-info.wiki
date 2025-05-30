@@ -30,6 +30,29 @@ Cuenca del Júcar | Júcar | CHJ
 Cuenca del Segura | Segura | CHS
 Cuencas internas de Cataluña, Galicia, País Vasco, Andalucía | Varios | Gestionadas por las comunidades autónomas
 
+# Scraping
+
+De cara a scraping por cada cuenca
+
+## Cantabrico
+
+Su sitio oficial 
+
+https://www.chcantabrico.es/sai-sistema-automatico-de-informacion
+
+La info de embalses
+
+https://visor.saichcantabrico.es/
+
+**A tener en cuenta**
+
+Este hay que hacerlo con playwright o puppeteer y aque si entramos en la info y pinchamos en embalses y elegimos "tabla" no cambia la url de navegación.
+
+Lo unico positivo esa tabla está en HTML
+
+
+# Comunidad autonoma
+
 Y el mapeo de embalses por comunidad autónoma y provincia
 
 #### Andalucia

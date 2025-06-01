@@ -242,6 +242,7 @@ TODO: Comprobar si la lista esta completa
 |            | José Torán              | Sevilla   | Andalucía          | Guadalquivir           | 101       |
 |            | La Minilla              | Sevilla   | Andalucía          | Guadalquivir           | 58        |
 | 382        | Melonares               | Sevilla   | Andalucía          | Guadalquivir           | 186       |
+|            | Puebla de Cazalla       | Sevilla   | Andalucía          | Guadalquivir           | 63        |
 
 #### Extremadura
 

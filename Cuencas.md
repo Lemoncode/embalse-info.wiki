@@ -178,35 +178,13 @@ TODO: Comprobar si la lista esta completa
 | 350        | Zahara-El Gastor        | Cádiz     | Andalucía          | Guadalete-Barbate      | 223       |
 | 21         | Los Hurones             | Cádiz     | Andalucía          | Guadalete-Barbate      | 135       |
 | 58         | Bornos                  | Cádiz     | Andalucía          | Guadalete-Barbate      | 200       |
+|            | Barbate                 | Cádiz     | Andalucía          | Guadalete-Barbate      | 230       |
+|            | Celemín                 | Cádiz     | Andalucía          | Guadalete-Barbate      | 45        |
+|            | Guadarranque            | Cádiz     | Andalucía          | Mediterránea Andaluza  | 88        |
 | 171        | Iznájar                 | Córdoba   | Andalucía          | Guadalquivir           | 920       |
 | 376        | La Breña II             | Córdoba   | Andalucía          | Guadalquivir           | 823       |
 | 242        | Puente Nuevo            | Córdoba   | Andalucía          | Guadalquivir           | 281       |
 | 267        | San Rafael de Navallana | Córdoba   | Andalucía          | Guadalquivir           | 156       |
-| 211        | Negratín                | Granada   | Andalucía          | Guadalquivir           | 571       |
-| 115        | Cubillas                | Granada   | Andalucía          | Guadalquivir           | 14        |
-| 247        | Quéntar                 | Granada   | Andalucía          | Guadalquivir           | 14        |
-| 379        | Rules                   | Granada   | Andalucía          | Mediterránea Andaluza  | 111       |
-| 100        | Chanza                  | Huelva    | Andalucía          | Guadiana               | 338       |
-| 229        | Piedras                 | Huelva    | Andalucía          | Tinto, Odiel y Piedras | 60        |
-| 113        | Corumbel Bajo           | Huelva    | Andalucía          | Tinto, Odiel y Piedras | 19        |
-| 355        | Andévalo                | Huelva    | Andalucía          | Guadiana               | 634       |
-| 4          | Aguascebas              | Jaén      | Andalucía          | Guadalquivir           | 6         |
-| 316        | Tranco de Beas          | Jaén      | Andalucía          | Guadalquivir           | 506       |
-| 148        | Giribaile               | Jaén      | Andalucía          | Guadalquivir           | 491       |
-| 156        | Guadalmena              | Jaén      | Andalucía          | Guadalquivir           | 345       |
-| 248        | Quiebrajano             | Jaén      | Andalucía          | Guadalquivir           | 33        |
-| 347        | La Viñuela              | Málaga    | Andalucía          | Mediterránea Andaluza  | 165       |
-| 154        | Guadalhorce-Guadalteba  | Málaga    | Andalucía          | Mediterránea Andaluza  | 279       |
-| 108        | Conde de Guadalhorce    | Málaga    | Andalucía          | Mediterránea Andaluza  | 66        |
-| 380        | Casasola                | Málaga    | Andalucía          | Mediterránea Andaluza  | 22        |
-| 231        | El Pintado              | Sevilla   | Andalucía          | Guadalquivir           | 215       |
-| 253        | Retortillo              | Sevilla   | Andalucía          | Guadalquivir           | 61        |
-| 312        | Torre del Águila        | Sevilla   | Andalucía          | Guadalquivir           | 48        |
-| 382        | Melonares               | Sevilla   | Andalucía          | Guadalquivir           | 186       |
-|            | Barbate                 | Cádiz     | Andalucía          | Guadalete-Barbate      | 230       |
-|            | Celemín                 | Cádiz     | Andalucía          | Guadalete-Barbate      | 45        |
-|            | Guadarranque            | Cádiz     | Andalucía          | Mediterránea Andaluza  | 88        |
-|            | Montejaque              | Málaga    | Andalucía          | Mediterránea Andaluza  | 36        |
 |            | Bembézar                | Córdoba   | Andalucía          | Guadalquivir           | 32        |
 |            | Cordobilla              | Córdoba   | Andalucía          | Guadalquivir           | 33        |
 |            | Guadalmellato           | Córdoba   | Andalucía          | Guadalquivir           | 147       |
@@ -215,6 +193,10 @@ TODO: Comprobar si la lista esta completa
 |            | Sierra Boyera           | Córdoba   | Andalucía          | Guadalquivir           | 39        |
 |            | Vadomojón               | Córdoba   | Andalucía          | Guadalquivir           | 146       |
 |            | Yeguas                  | Córdoba   | Andalucía          | Guadalquivir           | 229       |
+| 211        | Negratín                | Granada   | Andalucía          | Guadalquivir           | 571       |
+| 115        | Cubillas                | Granada   | Andalucía          | Guadalquivir           | 14        |
+| 247        | Quéntar                 | Granada   | Andalucía          | Guadalquivir           | 14        |
+| 379        | Rules                   | Granada   | Andalucía          | Mediterránea Andaluza  | 111       |
 |            | Béznar                  | Granada   | Andalucía          | Mediterránea Andaluza  | 53        |
 |            | Canales                 | Granada   | Andalucía          | Guadalquivir           | 70        |
 |            | Colomera                | Granada   | Andalucía          | Guadalquivir           | 40        |
@@ -222,49 +204,44 @@ TODO: Comprobar si la lista esta completa
 |            | Los Bermejales          | Granada   | Andalucía          | Guadalquivir           | 91        |
 |            | El Portillo             | Granada   | Andalucía          | Guadalquivir           | 31        |
 |            | San Clemente            | Granada   | Andalucía          | Guadalquivir           | 117       |
-|            | Alcalá del Río          | Sevilla   | Andalucía          | Guadalquivir           | 20        |
+| 100        | Chanza                  | Huelva    | Andalucía          | Guadiana               | 338       |
+| 229        | Piedras                 | Huelva    | Andalucía          | Tinto, Odiel y Piedras | 60        |
+| 113        | Corumbel Bajo           | Huelva    | Andalucía          | Tinto, Odiel y Piedras | 19        |
+| 355        | Andévalo                | Huelva    | Andalucía          | Guadiana               | 634       |
+|            | Zufre                   | Huelva    | Andalucía          | Guadalquivir           | 175       |
+| 4          | Aguascebas              | Jaén      | Andalucía          | Guadalquivir           | 6         |
 |            | Anchuricas              | Jaén      | Andalucía          | Segura                 | 6         |
-|| Doña Aldonza | Jaén | Andalucía | Guadalquivir | 8 |
-|| Fernandina | Jaén | Andalucía | Guadalquivir | 165 |
-|| Giribaile | Jaén | Andalucía | Guadalquivir | 491 |
-|| Guadalén | Jaén | Andalucía | Guadalquivir | 159 |
-|| Guadalmena | Jaén | Andalucía | Guadalquivir | 345 |
-|| Jándula | Jaén | Andalucía | Guadalquivir | 322 |
-|| La Bolera | Jaén | Andalucía | Guadalquivir | 8 |
-|| La Fernandina | Jaén | Andalucía | Guadalquivir | 165 |
-|| Lancha del Genil | Jaén | Andalucía | Guadalquivir | 0 |
-|| Los Moros | Jaén | Andalucía | Guadalquivir | 3 |
-|| María Cristina | Jaén | Andalucía | Guadalquivir | 0 |
-|| Montillana | Jaén | Andalucía | Guadalquivir | 0 |
-|| Pedro Marín | Jaén | Andalucía | Guadalquivir | 80 |
-|| Quiebrajano | Jaén | Andalucía | Guadalquivir | 33 |
-|| Rumblar | Jaén | Andalucía | Guadalquivir | 88 |
-|| Tranco de Beas | Jaén | Andalucía | Guadalquivir | 506 |
-|| Vadocañas | Jaén | Andalucía | Guadalquivir | 168 |
-|| Víboras | Jaén | Andalucía | Guadalquivir | 11 |
-|| Yeguas | Jaén | Andalucía | Guadalquivir | 0 |
-|| Zocueca | Jaén | Andalucía | Guadalquivir | 5 |
-|| Casasola | Málaga | Andalucía | Mediterránea Andaluza | 22 |
-|| Conde de Guadalhorce | Málaga | Andalucía | Mediterránea Andaluza | 66 |
-|| Guadalhorce-Guadalteba | Málaga | Andalucía | Mediterránea Andaluza | 279 |
-|| Guadalteba | Málaga | Andalucía | Mediterránea Andaluza | 0 |
-|| La Concepción | Málaga | Andalucía | Mediterránea Andaluza | 62 |
-|| La Viñuela | Málaga | Andalucía | Mediterránea Andaluza | 165 |
-|| Limonero | Málaga | Andalucía | Mediterránea Andaluza | 22 |
-|| Nuevo | Málaga | Andalucía | Mediterránea Andaluza | 0 |
-|| San Juan de la Niña | Málaga | Andalucía | Mediterránea Andaluza | 0 |
-|| Cabezas de Arjona | Sevilla | Andalucía | Guadalquivir | 0 |
-|| Cala | Sevilla | Andalucía | Guadalquivir | 56 |
-|| El Pintado | Sevilla | Andalucía | Guadalquivir | 215 |
-|| El Retortillo | Sevilla | Andalucía | Guadalquivir | 61 |
-|| Gergal | Sevilla | Andalucía | Guadalquivir | 35 |
-|| Huesna | Sevilla | Andalucía | Guadalquivir | 19 |
-|| José Torán | Sevilla | Andalucía | Guadalquivir | 0 |
-|| La Minilla | Sevilla | Andalucía | Guadalquivir | 63 |
-|| Rivera de Huelva | Sevilla | Andalucía | Guadalquivir | 24 |
-|| Torrevieja | Sevilla | Andalucía | Guadalquivir | 0 |
-|| Torre del Águila | Sevilla | Andalucía | Guadalquivir | 48 |
-|| Zufre | Sevilla | Andalucía | Tinto, Odiel y Piedras | 0 |
+|            | Doña Aldonza            | Jaén      | Andalucía          | Guadalquivir           | 23        |
+|            | La Fernandina           | Jaén      | Andalucía          | Guadalquivir           | 247       |
+| 316        | Tranco de Beas          | Jaén      | Andalucía          | Guadalquivir           | 506       |
+| 148        | Giribaile               | Jaén      | Andalucía          | Guadalquivir           | 491       |
+| 156        | Guadalmena              | Jaén      | Andalucía          | Guadalquivir           | 345       |
+| 248        | Quiebrajano             | Jaén      | Andalucía          | Guadalquivir           | 33        |
+|            | Guadalén                | Jaén      | Andalucía          | Guadalquivir           | 163       |
+|            | Jándula                 | Jaén      | Andalucía          | Guadalquivir           | 325       |
+|            | La Bolera               | Jaén      | Andalucía          | Guadalquivir           | 54        |
+|            | Pedro Marín             | Jaén      | Andalucía          | Guadalquivir           | 19        |
+|            | Rumblar                 | Jaén      | Andalucía          | Guadalquivir           | 140       |
+|            | Víboras                 | Jaén      | Andalucía          | Guadalquivir           | 17        |
+|            | Zocueca                 | Jaén      | Andalucía          | Guadalquivir           | 5         |
+| 347        | La Viñuela              | Málaga    | Andalucía          | Mediterránea Andaluza  | 165       |
+| 154        | Guadalhorce-Guadalteba  | Málaga    | Andalucía          | Mediterránea Andaluza  | 279       |
+| 108        | Conde de Guadalhorce    | Málaga    | Andalucía          | Mediterránea Andaluza  | 66        |
+| 380        | Casasola                | Málaga    | Andalucía          | Mediterránea Andaluza  | 22        |
+|            | Guadalteba              | Málaga    | Andalucía          | Mediterránea Andaluza  | 195       |
+|            | La Concepción           | Málaga    | Andalucía          | Mediterránea Andaluza  | 62        |
+|            | Limonero                | Málaga    | Andalucía          | Mediterránea Andaluza  | 22        |
+|            | Montejaque              | Málaga    | Andalucía          | Mediterránea Andaluza  | 36        |
+|            | Alcalá del Río          | Sevilla   | Andalucía          | Guadalquivir           | 20        |
+|            | Cala                    | Sevilla   | Andalucía          | Guadalquivir           | 59        |
+| 231        | El Pintado              | Sevilla   | Andalucía          | Guadalquivir           | 215       |
+| 253        | El Retortillo           | Sevilla   | Andalucía          | Guadalquivir           | 61        |
+| 312        | Torre del Águila        | Sevilla   | Andalucía          | Guadalquivir           | 48        |
+|            | Gergal                  | Sevilla   | Andalucía          | Guadalquivir           | 35        |
+|            | Huesna                  | Sevilla   | Andalucía          | Guadalquivir           | 135       |
+|            | José Torán              | Sevilla   | Andalucía          | Guadalquivir           | 101       |
+|            | La Minilla              | Sevilla   | Andalucía          | Guadalquivir           | 58        |
+| 382        | Melonares               | Sevilla   | Andalucía          | Guadalquivir           | 186       |
 
 #### Extremadura
 

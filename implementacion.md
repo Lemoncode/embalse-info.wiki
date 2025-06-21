@@ -10,7 +10,7 @@ Ver modelo en proyecto (pedir permiso): https://drive.google.com/open?id=1y6TD1B
 
 https://github.com/Lemoncode/gex-doc
 
-## Propuesta End points (pasarla a open api)
+## Propuesta End points
 
 ### Duda
 

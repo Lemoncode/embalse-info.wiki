@@ -2,6 +2,33 @@
 
 Estructura del mono repo
 
+```
+.
+├── packages
+│   └── db-commands-import
+├── integrations
+│   ├── arcgis
+│   │   ├── integration
+│   │   └── console-runner
+│   ├── scrapi-cuenca-andalucia
+│   │   ├── integration
+│   │   └── console-runner
+│   └── scraping-cuenca-cantabrico
+│       ├── integration
+│       └── console-runner
+├── functions
+│   ├── arcgis-function
+│   └── scraping-functions
+├── rest-api
+└── front
+```
+
+Tanto `packages` como `integrations` serán librerías internas y tendrás dependencia de compilación.
+
+La idea es que podamos probar cada herramienta de integración con un console runner, que por ejemplo podría volcar a un fichero.
+
+Las `azure functions` usaran esas integraciones y tiraran de db-commands-import para volcarlas a BBDD.
+
 # Backend
 
 ## Modelado

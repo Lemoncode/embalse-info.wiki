@@ -20,7 +20,7 @@ Estructura del mono repo
 ├── functions
 │   ├── arcgis-function
 │   └── scraping-functions
-├── rest-api
+├── rest-api (*) Lo vamos a eliminar y lo dejamos en NextJS
 └── front
 ```
 

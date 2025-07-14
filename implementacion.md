@@ -5,6 +5,7 @@ Estructura del mono repo
 ```
 .
 ├── packages
+│   ├── db-model
 │   └── db-commands-import
 ├── integrations
 │   ├── arcgis

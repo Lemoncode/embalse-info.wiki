@@ -86,13 +86,17 @@ Hay que navegar a "tiempo real", de ahí sale un mapa, pero arriba pinchas en su
 
 ... otra experiencia religiosa
 
-## 🔴 Guadiana
+## 🟡 Guadiana
 
 Su sitio oficial
 
 http://www.saihguadiana.com/
 
-Caído cuando lo probé
+Aqui se ven los datos
+
+https://www.siraguadiana.com/E/DATOS
+
+Pero hay como una carga rara, hay que probarlo
 
 ## 🟢 Guadalquivir
 

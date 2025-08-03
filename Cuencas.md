@@ -50,7 +50,9 @@ Este hay que hacerlo con playwright o puppeteer y aque si entramos en la info y 
 
 Lo unico positivo esa tabla está en HTML
 
-## 🟢 Miño Sil
+## 🟡 Miño Sil
+
+**Hace falta tirar de Puppeteer**
 
 Su sitio oficial
 

@@ -34,7 +34,7 @@ En España, la gestión del agua se organiza principalmente por cuencas hidrogr�
 
 De cara a scraping por cada cuenca
 
-## 🟡 Cantabrico
+## 🟢 Cantabrico
 
 Su sitio oficial
 
@@ -44,11 +44,9 @@ La info de embalses
 
 https://visor.saichcantabrico.es/
 
-**A tener en cuenta**
+Se puede hacer tirando de petición ajax
 
-Este hay que hacerlo con playwright o puppeteer y aque si entramos en la info y pinchamos en embalses y elegimos "tabla" no cambia la url de navegación.
-
-Lo unico positivo esa tabla está en HTML
+https://drive.google.com/open?id=1I3CE9_Z6FCq1QQ-gdY2DBl8armyorpW0&usp=drive_fs
 
 ## 🟡 Miño Sil
 

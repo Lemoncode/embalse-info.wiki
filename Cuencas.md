@@ -34,7 +34,7 @@ En España, la gestión del agua se organiza principalmente por cuencas hidrogr�
 
 De cara a scraping por cada cuenca
 
-## 🟢 Cantabrico
+## 🟢 🔨 Cantabrico
 
 Su sitio oficial
 
@@ -48,7 +48,7 @@ Se puede hacer tirando de petición ajax
 
 https://drive.google.com/open?id=1I3CE9_Z6FCq1QQ-gdY2DBl8armyorpW0&usp=drive_fs
 
-## 🟡 Miño Sil
+## 🟢 🔨 Miño Sil
 
 **Hace falta tirar de Puppeteer**
 
@@ -62,7 +62,7 @@ https://saih.chminosil.es/index.php?url=/datos/mapas/mapa:H1/area:HID/acc:1
 
 Este se puede hacer con cheerio, hay que buscar las entradas que pongan "embalse"
 
-## 🟢 Duero
+## 🟢 🔨 Duero
 
 La info de embalses
 
@@ -84,7 +84,7 @@ Hay que navegar a "tiempo real", de ahí sale un mapa, pero arriba pinchas en su
 
 ... otra experiencia religiosa
 
-## 🟢 [Custom] Guadiana
+## 🟢 🔨 [Custom] Guadiana
 
 Su sitio oficial
 
@@ -98,7 +98,7 @@ Pero hay como una carga rara, hay que probarlo
 
 Video aquí de como extraerlos: https://drive.google.com/open?id=1P6NXmvE8b8IPsxYgU0uMIiLC91wSrbLA&usp=drive_fs
 
-## 🟢 Guadalquivir
+## 🟢 🔨 Guadalquivir
 
 Su sitio oficial
 
@@ -132,7 +132,7 @@ ojo hay que elegir embalses, despues resumen y ya sale una tabla
 
 Hay que hacerlo con playwright
 
-## 🟢 Ebro
+## 🟢 🔨 Ebro
 
 Su sitio oficial
 

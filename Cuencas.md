@@ -118,22 +118,10 @@ https://www.chsegura.es/es/cuenca/redes-de-control/saih/
 
 No he sido capaz de encontrar nada
 
-## 🟡 Jucar
+## 🟢 🔨 Jucar
 
 Parece que el bueno es este: 
 https://saih.chj.es/embalses
-
-Su sitio oficial
-
-https://saih.chj.es/chj/saih/
-
-La info de embalses
-
-https://saih.chj.es/chj/saih/resumenEmbalses
-
-ojo hay que elegir embalses, despues resumen y ya sale una tabla
-
-Hay que hacerlo con playwright
 
 ## 🟢 🔨 Ebro
 

@@ -86,7 +86,7 @@ Hay que navegar a "tiempo real", de ahí sale un mapa, pero arriba pinchas en su
 
 ... otra experiencia religiosa
 
-## 🟡 Guadiana
+## 🟢 [Custom] Guadiana
 
 Su sitio oficial
 
@@ -97,6 +97,8 @@ Aqui se ven los datos
 https://www.siraguadiana.com/E/DATOS
 
 Pero hay como una carga rara, hay que probarlo
+
+Video aquí de como extraerlos: https://drive.google.com/open?id=1P6NXmvE8b8IPsxYgU0uMIiLC91wSrbLA&usp=drive_fs
 
 ## 🟢 Guadalquivir
 

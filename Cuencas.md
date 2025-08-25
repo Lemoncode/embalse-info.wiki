@@ -158,9 +158,10 @@ Sacar de aquí con playwright (dificil)
 
 https://aplicacions.aca.gencat.cat/aetr/vishid/#damChartModal
 
-**UPDATE** Monica ha encontrad un JSON donde podemos descargar
+**UPDATE** Monica y Guste han encontrad dos JSON donde podemos descargar
 
 https://aplicacions.aca.gencat.cat/sdim2/apirest/catalog?componentType=embassament
+https://aplicacions.aca.gencat.cat/sdim2/apirest/data/EMBASSAMENT-EST
 
 ## Andalucía
 

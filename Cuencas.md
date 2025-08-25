@@ -146,13 +146,17 @@ https://www.uragentzia.euskadi.eus/inicio/
 
 Lo que he encontrado es un PDF de 2018, si alguien se anima a investigar a ver si hay forma de encontrarlo
 
-## 🔴 Catalana
+## 🟡  Catalana
 
 Su sitio oficial
 
 https://aplicacions.aca.gencat.cat/aetr/vishid/
 
 No he encontrado, es un mapa, sacarlo del mapa creo que sería una "experiencia religiosa" con playwright
+
+Sacar de aquí con playwright (dificil)
+
+https://aplicacions.aca.gencat.cat/aetr/vishid/#damChartModal
 
 ## Andalucía
 

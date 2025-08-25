@@ -110,13 +110,16 @@ https://www.chguadalquivir.es/saih/
 
 Segur si, pero madre mía (tabla chusquera a la izquierda)
 
-## 🔴 Segura
+## 🟢 Segura
 
 Su sitio oficial
 
 https://www.chsegura.es/es/cuenca/redes-de-control/saih/
 
-No he sido capaz de encontrar nada
+La página con los embalses:
+
+https://chsegura.es/es/cuenca/redes-de-control/estadisticas-hidrologicas/estado-de-embalses/
+
 
 ## 🟢 🔨 Jucar
 

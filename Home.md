@@ -25,3 +25,9 @@ Sistemas SAIH
 
 https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/saih.html
 
+## Integración scrapers con Azure Functions
+
+[Evolucion integraciones](./evolucion-integracions)
+
+[Issues para mirar y arreglar](./issues-integraciones)
+

@@ -34,7 +34,7 @@ En España, la gestión del agua se organiza principalmente por cuencas hidrogr�
 
 De cara a scraping por cada cuenca
 
-## 🟢 🔨 Cantabrico
+## 🟢 🔨 ☁️ Cantabrico
 
 Su sitio oficial
 
@@ -146,7 +146,7 @@ https://www.uragentzia.euskadi.eus/inicio/
 
 Lo que he encontrado es un PDF de 2018, si alguien se anima a investigar a ver si hay forma de encontrarlo
 
-## 🟡  Catalana
+## 🟡 ☁️ Catalana
 
 Su sitio oficial
 
